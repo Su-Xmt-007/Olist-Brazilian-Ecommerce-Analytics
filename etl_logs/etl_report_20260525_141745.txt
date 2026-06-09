@@ -1,0 +1,42 @@
+============================================================
+OLIST ETL PIPELINE — RUN REPORT
+============================================================
+Run date    : 2026-05-25 14:17:45
+Duration    : 16s
+Status      : SUCCESS
+
+── RAW DATA LOADED ──────────────────────────────────
+  orders          -> 99,441 rows x 8 cols
+  customers       -> 99,441 rows x 5 cols
+  items           -> 112,650 rows x 7 cols
+  payments        -> 103,886 rows x 5 cols
+  reviews         -> 99,224 rows x 7 cols
+  products        -> 32,951 rows x 9 cols
+  sellers         -> 3,095 rows x 4 cols
+  category        -> 71 rows x 2 cols
+
+── ORDERS PROCESSING ────────────────────────────────
+  Total orders loaded  : 99,441
+  Delivered orders     : 96,470
+  Impossible rows drop : 8
+  Late delivery rate   : 8.1%
+
+── MASTER TABLE ─────────────────────────────────────
+  Shape     : (110189, 27)
+  Null %    : 0.08%
+
+── RFM SEGMENTS ─────────────────────────────────────
+  Total customers : 93,350
+  At Risk               : 22,228 (23.8%)
+  Loyal                 : 18,823 (20.2%)
+  Lost                  : 14,986 (16.1%)
+  New Customers         : 14,980 (16.0%)
+  Champions             : 14,959 (16.0%)
+  Potential Loyalists   : 7,374 (7.9%)
+
+── OUTPUT FILES ─────────────────────────────────────
+  master_flat_table.csv          | 110,189 rows | 39831.0 KB
+  orders_clean.csv               | 96,470 rows | 16531.8 KB
+  rfm_segments.csv               | 93,350 rows | 6169.4 KB
+
+============================================================

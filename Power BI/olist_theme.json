@@ -1,0 +1,215 @@
+{
+  "name": "Olist Analytics Theme",
+  "dataColors": [
+    "#4A9EF5",
+    "#4FC89A",
+    "#F5A623",
+    "#F07070",
+    "#A78BFA",
+    "#38BDF8",
+    "#FB923C",
+    "#34D399",
+    "#F472B6",
+    "#FACC15"
+  ],
+  "background": "#1B2A4A",
+  "foreground": "#D9E3F0",
+  "tableAccent": "#4A9EF5",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#243759" } }, "transparency": 0 }],
+        "border": [{ "color": { "solid": { "color": "#2E4875" } }, "radius": 8 }],
+        "title": [{
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 11,
+          "show": true
+        }],
+        "subTitle": [{ "show": false }],
+        "legend": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 10
+        }]
+      }
+    },
+    "card": {
+      "*": {
+        "calloutValue": [{
+          "fontSize": 20,
+          "fontColor": { "solid": { "color": "#FFFFFF" } },
+          "wordWrap": false
+        }],
+        "categoryLabel": [{
+          "fontSize": 10,
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "show": true
+        }],
+        "background": [{ "color": { "solid": { "color": "#243759" } }, "transparency": 0 }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "plotArea": [{
+          "background": { "color": { "solid": { "color": "#243759" } }, "transparency": 0 }
+        }],
+        "categoryAxis": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9,
+          "gridlineColor": { "solid": { "color": "#2E4875" } }
+        }],
+        "valueAxis": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9,
+          "gridlineColor": { "solid": { "color": "#2E4875" } }
+        }],
+        "line": [{ "strokeWidth": 2 }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "plotArea": [{
+          "background": { "color": { "solid": { "color": "#243759" } }, "transparency": 0 }
+        }],
+        "categoryAxis": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9
+        }],
+        "valueAxis": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9,
+          "gridlineColor": { "solid": { "color": "#2E4875" } }
+        }],
+        "dataLabels": [{
+          "color": { "solid": { "color": "#FFFFFF" } },
+          "fontSize": 8
+        }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "plotArea": [{
+          "background": { "color": { "solid": { "color": "#243759" } }, "transparency": 0 }
+        }],
+        "categoryAxis": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9
+        }],
+        "valueAxis": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9,
+          "gridlineColor": { "solid": { "color": "#2E4875" } }
+        }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#243759" } }, "transparency": 0 }],
+        "legend": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 10
+        }],
+        "dataLabels": [{
+          "color": { "solid": { "color": "#FFFFFF" } },
+          "fontSize": 9
+        }]
+      }
+    },
+    "pieChart": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#243759" } }, "transparency": 0 }],
+        "legend": [{
+          "labelColor": { "solid": { "color": "#8BA7D0" } }
+        }]
+      }
+    },
+    "matrix": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#243759" } }, "transparency": 0 }],
+        "columnHeaders": [{
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9,
+          "background": { "solid": { "color": "#1B2A4A" } }
+        }],
+        "rowHeaders": [{
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 9,
+          "background": { "solid": { "color": "#1B2A4A" } }
+        }],
+        "values": [{
+          "fontColor": { "solid": { "color": "#FFFFFF" } },
+          "fontSize": 9
+        }],
+        "grid": [{
+          "gridVertical": false,
+          "gridHorizontalColor": { "solid": { "color": "#2E4875" } }
+        }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#243759" } }, "transparency": 0 }],
+        "columnHeaders": [{
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "backColor": { "solid": { "color": "#1B2A4A" } },
+          "fontSize": 10
+        }],
+        "values": [{
+          "fontColor": { "solid": { "color": "#FFFFFF" } },
+          "fontSize": 9,
+          "backColor": { "solid": { "color": "#243759" } },
+          "bandedRowColor": { "solid": { "color": "#1B2A4A" } }
+        }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1B2A4A" } }, "transparency": 0 }],
+        "data": [{
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "fontSize": 10,
+          "background": { "solid": { "color": "#1B2A4A" } }
+        }],
+        "selection": [{
+          "selectAllCheckboxEnabled": false,
+          "singleSelect": false
+        }],
+        "header": [{
+          "fontColor": { "solid": { "color": "#8BA7D0" } },
+          "background": { "solid": { "color": "#1B2A4A" } },
+          "fontSize": 10
+        }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1B2A4A" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#142038" } }, "transparency": 0 }]
+      }
+    }
+  },
+  "textClasses": {
+    "callout": {
+      "fontSize": 20,
+      "fontFace": "Arial",
+      "color": "#FFFFFF"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Arial",
+      "color": "#FFFFFF"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Arial",
+      "color": "#8BA7D0"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Arial",
+      "color": "#8BA7D0"
+    }
+  },
+  "good": "#4FC89A",
+  "neutral": "#F5A623",
+  "bad": "#F07070"
+}

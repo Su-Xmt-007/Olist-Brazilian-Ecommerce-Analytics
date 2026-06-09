@@ -1,0 +1,317 @@
+[2026-05-25 14:03:04] [INFO] Logger initialised
+[2026-05-25 14:03:04] [INFO] Log file: E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\etl_logs\etl_pipeline.log
+[2026-05-25 14:03:08] [INFO] Config loaded
+[2026-05-25 14:03:08] [INFO] Raw dir    : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\raw
+[2026-05-25 14:03:08] [INFO] Output dir : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\processed
+[2026-05-25 14:03:28] [INFO] =======================================================
+[2026-05-25 14:03:28] [INFO] EXTRACT PHASE — Loading raw tables
+[2026-05-25 14:03:28] [INFO] =======================================================
+[2026-05-25 14:03:28] [INFO]   Extracted orders       -> 99,441 rows x 8 cols
+[2026-05-25 14:03:29] [INFO]   Extracted customers    -> 99,441 rows x 5 cols
+[2026-05-25 14:03:29] [INFO]   Extracted items        -> 112,650 rows x 7 cols
+[2026-05-25 14:03:29] [INFO]   Extracted payments     -> 103,886 rows x 5 cols
+[2026-05-25 14:03:30] [INFO]   Extracted reviews      -> 99,224 rows x 7 cols
+[2026-05-25 14:03:30] [INFO]   Extracted products     -> 32,951 rows x 9 cols
+[2026-05-25 14:03:30] [INFO]   Extracted sellers      -> 3,095 rows x 4 cols
+[2026-05-25 14:03:30] [INFO]   Extracted category     -> 71 rows x 2 cols
+[2026-05-25 14:03:30] [INFO] Extract complete — 8 tables in 2s
+[2026-05-25 14:03:38] [INFO] =======================================================
+[2026-05-25 14:03:38] [INFO] VALIDATE PHASE — Data quality checks
+[2026-05-25 14:03:38] [INFO] =======================================================
+[2026-05-25 14:03:38] [INFO] Validating row counts...
+[2026-05-25 14:03:38] [INFO]   orders       -> 99,441 rows OK
+[2026-05-25 14:03:38] [INFO]   customers    -> 99,441 rows OK
+[2026-05-25 14:03:38] [INFO]   items        -> 112,650 rows OK
+[2026-05-25 14:03:38] [INFO]   payments     -> 103,886 rows OK
+[2026-05-25 14:03:38] [INFO] Validating key columns...
+[2026-05-25 14:03:38] [INFO]   orders       -> all key columns present OK
+[2026-05-25 14:03:38] [INFO]   customers    -> all key columns present OK
+[2026-05-25 14:03:38] [INFO]   items        -> all key columns present OK
+[2026-05-25 14:03:38] [INFO]   payments     -> all key columns present OK
+[2026-05-25 14:03:38] [INFO]   reviews      -> all key columns present OK
+[2026-05-25 14:03:38] [INFO] Validating null rates in critical columns...
+[2026-05-25 14:03:38] [INFO]   orders.order_id -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO]   orders.customer_id -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO]   orders.order_status -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO]   customers.customer_id -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO]   customers.customer_unique_id -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO]   payments.order_id -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO]   payments.payment_value -> 0 nulls OK
+[2026-05-25 14:03:38] [INFO] Validating for duplicates...
+[2026-05-25 14:03:38] [INFO]   orders.order_id -> no duplicates OK
+[2026-05-25 14:03:38] [INFO]   customers.customer_id -> no duplicates OK
+[2026-05-25 14:03:38] [INFO]   products.product_id -> no duplicates OK
+[2026-05-25 14:03:38] [INFO] Validation phase complete
+[2026-05-25 14:17:28] [INFO] =======================================================
+[2026-05-25 14:17:28] [INFO] EXTRACT PHASE — Loading raw tables
+[2026-05-25 14:17:28] [INFO] =======================================================
+[2026-05-25 14:17:28] [INFO]   Extracted orders       -> 99,441 rows x 8 cols
+[2026-05-25 14:17:28] [INFO]   Extracted customers    -> 99,441 rows x 5 cols
+[2026-05-25 14:17:29] [INFO]   Extracted items        -> 112,650 rows x 7 cols
+[2026-05-25 14:17:29] [INFO]   Extracted payments     -> 103,886 rows x 5 cols
+[2026-05-25 14:17:29] [INFO]   Extracted reviews      -> 99,224 rows x 7 cols
+[2026-05-25 14:17:30] [INFO]   Extracted products     -> 32,951 rows x 9 cols
+[2026-05-25 14:17:30] [INFO]   Extracted sellers      -> 3,095 rows x 4 cols
+[2026-05-25 14:17:30] [INFO]   Extracted category     -> 71 rows x 2 cols
+[2026-05-25 14:17:30] [INFO] Extract complete — 8 tables in 1s
+[2026-05-25 14:17:30] [INFO] =======================================================
+[2026-05-25 14:17:30] [INFO] VALIDATE PHASE — Data quality checks
+[2026-05-25 14:17:30] [INFO] =======================================================
+[2026-05-25 14:17:30] [INFO] Validating row counts...
+[2026-05-25 14:17:30] [INFO]   orders       -> 99,441 rows OK
+[2026-05-25 14:17:30] [INFO]   customers    -> 99,441 rows OK
+[2026-05-25 14:17:30] [INFO]   items        -> 112,650 rows OK
+[2026-05-25 14:17:30] [INFO]   payments     -> 103,886 rows OK
+[2026-05-25 14:17:30] [INFO] Validating key columns...
+[2026-05-25 14:17:30] [INFO]   orders       -> all key columns present OK
+[2026-05-25 14:17:30] [INFO]   customers    -> all key columns present OK
+[2026-05-25 14:17:30] [INFO]   items        -> all key columns present OK
+[2026-05-25 14:17:30] [INFO]   payments     -> all key columns present OK
+[2026-05-25 14:17:30] [INFO]   reviews      -> all key columns present OK
+[2026-05-25 14:17:30] [INFO] Validating null rates in critical columns...
+[2026-05-25 14:17:30] [INFO]   orders.order_id -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO]   orders.customer_id -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO]   orders.order_status -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO]   customers.customer_id -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO]   customers.customer_unique_id -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO]   payments.order_id -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO]   payments.payment_value -> 0 nulls OK
+[2026-05-25 14:17:30] [INFO] Validating for duplicates...
+[2026-05-25 14:17:30] [INFO]   orders.order_id -> no duplicates OK
+[2026-05-25 14:17:30] [INFO]   customers.customer_id -> no duplicates OK
+[2026-05-25 14:17:30] [INFO]   products.product_id -> no duplicates OK
+[2026-05-25 14:17:30] [INFO] Validation phase complete
+[2026-05-25 14:17:30] [INFO] =======================================================
+[2026-05-25 14:17:30] [INFO] TRANSFORM PHASE — Cleaning and engineering
+[2026-05-25 14:17:30] [INFO] =======================================================
+[2026-05-25 14:17:30] [INFO] Transforming orders...
+[2026-05-25 14:17:30] [INFO]   order_approved_at: filled 160 nulls
+[2026-05-25 14:17:30] [INFO]   Removed 8 impossible rows
+[2026-05-25 14:17:30] [INFO]   Delivered orders: 96,470
+[2026-05-25 14:17:30] [INFO]   Late delivery rate: 8.1%
+[2026-05-25 14:17:30] [INFO] Transforming reviews...
+[2026-05-25 14:17:30] [INFO]   Filled 145903 null text fields
+[2026-05-25 14:17:30] [INFO] Transforming products...
+[2026-05-25 14:17:30] [INFO]   product_weight_g: filled 2 nulls with median 700.0
+[2026-05-25 14:17:30] [INFO]   product_length_cm: filled 2 nulls with median 25.0
+[2026-05-25 14:17:30] [INFO]   product_height_cm: filled 2 nulls with median 13.0
+[2026-05-25 14:17:30] [INFO]   product_width_cm: filled 2 nulls with median 20.0
+[2026-05-25 14:17:30] [INFO]   Products nulls remaining: 0
+[2026-05-25 14:17:30] [INFO] Building master flat table...
+[2026-05-25 14:17:30] [INFO]   After + customers : (96470, 15)
+[2026-05-25 14:17:31] [INFO]   After + items     : (110189, 21)
+[2026-05-25 14:17:31] [INFO]   After + payments  : (110189, 24)
+[2026-05-25 14:17:31] [INFO]   After + reviews   : (110189, 25)
+[2026-05-25 14:17:31] [INFO]   After + products  : (110189, 26)
+[2026-05-25 14:17:31] [INFO]   After + sellers   : (110189, 27)
+[2026-05-25 14:17:32] [INFO]   Master table final: (110189, 27)
+[2026-05-25 14:17:32] [INFO] Building RFM scores...
+[2026-05-25 14:17:32] [INFO]   Reference date: 2018-08-30
+[2026-05-25 14:17:41] [INFO]   Customers scored: 93,350
+[2026-05-25 14:17:41] [INFO]     At Risk               : 22,228 (23.8%)
+[2026-05-25 14:17:41] [INFO]     Loyal                 : 18,823 (20.2%)
+[2026-05-25 14:17:41] [INFO]     Lost                  : 14,986 (16.1%)
+[2026-05-25 14:17:41] [INFO]     New Customers         : 14,980 (16.0%)
+[2026-05-25 14:17:41] [INFO]     Champions             : 14,959 (16.0%)
+[2026-05-25 14:17:41] [INFO]     Potential Loyalists   : 7,374 (7.9%)
+[2026-05-25 14:17:41] [INFO] Post-transform validation...
+[2026-05-25 14:17:41] [INFO]   Master table null % = 0.08% OK
+[2026-05-25 14:17:41] [INFO]   Late delivery rate = 8.1% OK
+[2026-05-25 14:17:41] [INFO]   RFM customers = 93,350 OK
+[2026-05-25 14:17:41] [INFO] =======================================================
+[2026-05-25 14:17:41] [INFO] LOAD PHASE — Saving outputs
+[2026-05-25 14:17:41] [INFO] =======================================================
+[2026-05-25 14:17:43] [INFO]   Saved master_flat_table.csv          | 110,189 rows | 39831 KB
+[2026-05-25 14:17:44] [INFO]   Saved orders_clean.csv               | 96,470 rows | 16532 KB
+[2026-05-25 14:17:45] [INFO]   Saved rfm_segments.csv               | 93,350 rows | 6169 KB
+[2026-05-25 14:17:45] [INFO] Generating ETL report...
+[2026-05-25 14:17:45] [INFO] Report saved: etl_report_20260525_141745.txt
+[2026-05-25 14:17:45] [INFO] =======================================================
+[2026-05-25 14:17:45] [INFO] PIPELINE COMPLETE — SUCCESS
+[2026-05-25 14:17:45] [INFO] =======================================================
+[2026-05-31 12:53:44] [INFO] Logger initialised
+[2026-05-31 12:53:44] [INFO] Log file: E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\etl_logs\etl_pipeline.log
+[2026-05-31 12:57:14] [INFO] Logger initialised
+[2026-05-31 12:57:14] [INFO] Log file: E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\etl_logs\etl_pipeline.log
+[2026-05-31 12:57:24] [INFO] Config loaded
+[2026-05-31 12:57:24] [INFO] Raw dir    : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\raw
+[2026-05-31 12:57:24] [INFO] Output dir : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\processed
+[2026-05-31 13:06:17] [INFO] Logger initialised
+[2026-05-31 13:06:17] [INFO] Log file: E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\etl_logs\etl_pipeline.log
+[2026-05-31 13:06:24] [INFO] Config loaded
+[2026-05-31 13:06:24] [INFO] Raw dir    : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\raw
+[2026-05-31 13:06:24] [INFO] Output dir : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\processed
+[2026-05-31 13:06:36] [INFO] =======================================================
+[2026-05-31 13:06:36] [INFO] EXTRACT PHASE — Loading raw tables
+[2026-05-31 13:06:36] [INFO] =======================================================
+[2026-05-31 13:06:37] [INFO]   Extracted orders       -> 99,441 rows x 8 cols
+[2026-05-31 13:06:37] [INFO]   Extracted customers    -> 99,441 rows x 5 cols
+[2026-05-31 13:06:38] [INFO]   Extracted items        -> 112,650 rows x 7 cols
+[2026-05-31 13:06:38] [INFO]   Extracted payments     -> 103,886 rows x 5 cols
+[2026-05-31 13:06:38] [INFO]   Extracted reviews      -> 99,224 rows x 7 cols
+[2026-05-31 13:06:38] [INFO]   Extracted products     -> 32,951 rows x 9 cols
+[2026-05-31 13:06:38] [INFO]   Extracted sellers      -> 3,095 rows x 4 cols
+[2026-05-31 13:06:38] [INFO]   Extracted category     -> 71 rows x 2 cols
+[2026-05-31 13:06:38] [INFO] Extract complete — 8 tables in 2s
+[2026-05-31 13:44:59] [INFO] =======================================================
+[2026-05-31 13:44:59] [INFO] VALIDATE PHASE — Data quality checks
+[2026-05-31 13:44:59] [INFO] =======================================================
+[2026-05-31 13:44:59] [INFO] Validating row counts...
+[2026-05-31 13:44:59] [INFO]   orders       -> 99,441 rows OK
+[2026-05-31 13:44:59] [INFO]   customers    -> 99,441 rows OK
+[2026-05-31 13:44:59] [INFO]   items        -> 112,650 rows OK
+[2026-05-31 13:44:59] [INFO]   payments     -> 103,886 rows OK
+[2026-05-31 13:44:59] [INFO] Validating key columns...
+[2026-05-31 13:44:59] [INFO]   orders       -> all key columns present OK
+[2026-05-31 13:44:59] [INFO]   customers    -> all key columns present OK
+[2026-05-31 13:44:59] [INFO]   items        -> all key columns present OK
+[2026-05-31 13:44:59] [INFO]   payments     -> all key columns present OK
+[2026-05-31 13:44:59] [INFO]   reviews      -> all key columns present OK
+[2026-05-31 13:45:00] [INFO] Validating null rates in critical columns...
+[2026-05-31 13:45:00] [INFO]   orders.order_id -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO]   orders.customer_id -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO]   orders.order_status -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO]   customers.customer_id -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO]   customers.customer_unique_id -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO]   payments.order_id -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO]   payments.payment_value -> 0 nulls OK
+[2026-05-31 13:45:00] [INFO] Validating for duplicates...
+[2026-05-31 13:45:00] [INFO]   orders.order_id -> no duplicates OK
+[2026-05-31 13:45:00] [INFO]   customers.customer_id -> no duplicates OK
+[2026-05-31 13:45:00] [INFO]   products.product_id -> no duplicates OK
+[2026-05-31 13:45:00] [INFO] Validation phase complete
+[2026-05-31 20:11:46] [INFO] Logger initialised
+[2026-05-31 20:11:46] [INFO] Log file: E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\etl_logs\etl_pipeline.log
+[2026-05-31 20:11:50] [INFO] Config loaded
+[2026-05-31 20:11:50] [INFO] Raw dir    : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\raw
+[2026-05-31 20:11:50] [INFO] Output dir : E:\DATA ANALYST\Project\3_Olist E-commerce Customer Analysis\data\processed
+[2026-05-31 20:11:59] [INFO] =======================================================
+[2026-05-31 20:11:59] [INFO] EXTRACT PHASE — Loading raw tables
+[2026-05-31 20:11:59] [INFO] =======================================================
+[2026-05-31 20:12:00] [INFO]   Extracted orders       -> 99,441 rows x 8 cols
+[2026-05-31 20:12:00] [INFO]   Extracted customers    -> 99,441 rows x 5 cols
+[2026-05-31 20:12:00] [INFO]   Extracted items        -> 112,650 rows x 7 cols
+[2026-05-31 20:12:00] [INFO]   Extracted payments     -> 103,886 rows x 5 cols
+[2026-05-31 20:12:01] [INFO]   Extracted reviews      -> 99,224 rows x 7 cols
+[2026-05-31 20:12:01] [INFO]   Extracted products     -> 32,951 rows x 9 cols
+[2026-05-31 20:12:01] [INFO]   Extracted sellers      -> 3,095 rows x 4 cols
+[2026-05-31 20:12:01] [INFO]   Extracted category     -> 71 rows x 2 cols
+[2026-05-31 20:12:01] [INFO] Extract complete — 8 tables in 2s
+[2026-05-31 20:12:09] [INFO] =======================================================
+[2026-05-31 20:12:09] [INFO] VALIDATE PHASE — Data quality checks
+[2026-05-31 20:12:09] [INFO] =======================================================
+[2026-05-31 20:12:09] [INFO] Validating row counts...
+[2026-05-31 20:12:09] [INFO]   orders       -> 99,441 rows OK
+[2026-05-31 20:12:09] [INFO]   customers    -> 99,441 rows OK
+[2026-05-31 20:12:09] [INFO]   items        -> 112,650 rows OK
+[2026-05-31 20:12:09] [INFO]   payments     -> 103,886 rows OK
+[2026-05-31 20:12:09] [INFO] Validating key columns...
+[2026-05-31 20:12:09] [INFO]   orders       -> all key columns present OK
+[2026-05-31 20:12:09] [INFO]   customers    -> all key columns present OK
+[2026-05-31 20:12:09] [INFO]   items        -> all key columns present OK
+[2026-05-31 20:12:09] [INFO]   payments     -> all key columns present OK
+[2026-05-31 20:12:09] [INFO]   reviews      -> all key columns present OK
+[2026-05-31 20:12:09] [INFO] Validating null rates in critical columns...
+[2026-05-31 20:12:09] [INFO]   orders.order_id -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO]   orders.customer_id -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO]   orders.order_status -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO]   customers.customer_id -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO]   customers.customer_unique_id -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO]   payments.order_id -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO]   payments.payment_value -> 0 nulls OK
+[2026-05-31 20:12:09] [INFO] Validating for duplicates...
+[2026-05-31 20:12:09] [INFO]   orders.order_id -> no duplicates OK
+[2026-05-31 20:12:09] [INFO]   customers.customer_id -> no duplicates OK
+[2026-05-31 20:12:09] [INFO]   products.product_id -> no duplicates OK
+[2026-05-31 20:12:09] [INFO] Checking referential integrity...
+[2026-05-31 20:12:09] [INFO]   items → orders: OK
+[2026-05-31 20:12:09] [INFO] Validation phase complete
+[2026-05-31 20:12:28] [INFO] =======================================================
+[2026-05-31 20:12:28] [INFO] EXTRACT PHASE — Loading raw tables
+[2026-05-31 20:12:28] [INFO] =======================================================
+[2026-05-31 20:12:29] [INFO]   Extracted orders       -> 99,441 rows x 8 cols
+[2026-05-31 20:12:29] [INFO]   Extracted customers    -> 99,441 rows x 5 cols
+[2026-05-31 20:12:29] [INFO]   Extracted items        -> 112,650 rows x 7 cols
+[2026-05-31 20:12:30] [INFO]   Extracted payments     -> 103,886 rows x 5 cols
+[2026-05-31 20:12:30] [INFO]   Extracted reviews      -> 99,224 rows x 7 cols
+[2026-05-31 20:12:30] [INFO]   Extracted products     -> 32,951 rows x 9 cols
+[2026-05-31 20:12:30] [INFO]   Extracted sellers      -> 3,095 rows x 4 cols
+[2026-05-31 20:12:30] [INFO]   Extracted category     -> 71 rows x 2 cols
+[2026-05-31 20:12:30] [INFO] Extract complete — 8 tables in 2s
+[2026-05-31 20:12:30] [INFO] =======================================================
+[2026-05-31 20:12:30] [INFO] VALIDATE PHASE — Data quality checks
+[2026-05-31 20:12:30] [INFO] =======================================================
+[2026-05-31 20:12:30] [INFO] Validating row counts...
+[2026-05-31 20:12:30] [INFO]   orders       -> 99,441 rows OK
+[2026-05-31 20:12:30] [INFO]   customers    -> 99,441 rows OK
+[2026-05-31 20:12:30] [INFO]   items        -> 112,650 rows OK
+[2026-05-31 20:12:30] [INFO]   payments     -> 103,886 rows OK
+[2026-05-31 20:12:30] [INFO] Validating key columns...
+[2026-05-31 20:12:30] [INFO]   orders       -> all key columns present OK
+[2026-05-31 20:12:30] [INFO]   customers    -> all key columns present OK
+[2026-05-31 20:12:30] [INFO]   items        -> all key columns present OK
+[2026-05-31 20:12:30] [INFO]   payments     -> all key columns present OK
+[2026-05-31 20:12:30] [INFO]   reviews      -> all key columns present OK
+[2026-05-31 20:12:30] [INFO] Validating null rates in critical columns...
+[2026-05-31 20:12:30] [INFO]   orders.order_id -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO]   orders.customer_id -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO]   orders.order_status -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO]   customers.customer_id -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO]   customers.customer_unique_id -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO]   payments.order_id -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO]   payments.payment_value -> 0 nulls OK
+[2026-05-31 20:12:30] [INFO] Validating for duplicates...
+[2026-05-31 20:12:30] [INFO]   orders.order_id -> no duplicates OK
+[2026-05-31 20:12:30] [INFO]   customers.customer_id -> no duplicates OK
+[2026-05-31 20:12:30] [INFO]   products.product_id -> no duplicates OK
+[2026-05-31 20:12:30] [INFO] Checking referential integrity...
+[2026-05-31 20:12:31] [INFO]   items → orders: OK
+[2026-05-31 20:12:31] [INFO] Validation phase complete
+[2026-05-31 20:12:31] [INFO] =======================================================
+[2026-05-31 20:12:31] [INFO] TRANSFORM PHASE — Cleaning and engineering
+[2026-05-31 20:12:31] [INFO] =======================================================
+[2026-05-31 20:12:31] [INFO] Transforming orders...
+[2026-05-31 20:12:31] [INFO]   order_approved_at: filled 160 nulls
+[2026-05-31 20:12:31] [INFO]   Removed 8 impossible rows
+[2026-05-31 20:12:31] [INFO]   Delivered orders: 96,470
+[2026-05-31 20:12:31] [INFO]   Late delivery rate: 8.1%
+[2026-05-31 20:12:31] [INFO] Transforming reviews...
+[2026-05-31 20:12:31] [INFO]   Deduped reviews: 551 duplicates removed
+[2026-05-31 20:12:31] [INFO] Transforming products...
+[2026-05-31 20:12:32] [INFO]   product_weight_g: filled 2 nulls using category median
+[2026-05-31 20:12:32] [INFO]   product_length_cm: filled 2 nulls using category median
+[2026-05-31 20:12:32] [INFO]   product_height_cm: filled 2 nulls using category median
+[2026-05-31 20:12:32] [INFO]   product_width_cm: filled 2 nulls using category median
+[2026-05-31 20:12:32] [INFO]   Products nulls remaining: 0
+[2026-05-31 20:12:32] [INFO] Building master flat table...
+[2026-05-31 20:12:32] [INFO]   After + customers : (96470, 15)
+[2026-05-31 20:12:32] [INFO]   After + items     : (110189, 21)
+[2026-05-31 20:13:03] [INFO]   After + payments  : (110189, 24)
+[2026-05-31 20:13:03] [INFO]   After + reviews   : (110189, 25)
+[2026-05-31 20:13:03] [INFO]   After + products  : (110189, 26)
+[2026-05-31 20:13:03] [INFO]   After + sellers   : (110189, 27)
+[2026-05-31 20:13:03] [INFO]   Master table final: (110189, 27)
+[2026-05-31 20:13:03] [INFO] Building RFM scores...
+[2026-05-31 20:13:03] [INFO]   Reference date: 2018-08-30
+[2026-05-31 20:13:14] [INFO]   Customers scored: 93,350
+[2026-05-31 20:13:14] [INFO]     At Risk               : 22,228 (23.8%)
+[2026-05-31 20:13:14] [INFO]     Loyal                 : 18,823 (20.2%)
+[2026-05-31 20:13:14] [INFO]     Lost                  : 14,986 (16.1%)
+[2026-05-31 20:13:14] [INFO]     New Customers         : 14,980 (16.0%)
+[2026-05-31 20:13:14] [INFO]     Champions             : 14,959 (16.0%)
+[2026-05-31 20:13:14] [INFO]     Potential Loyalists   : 7,374 (7.9%)
+[2026-05-31 20:13:14] [INFO] Post-transform validation...
+[2026-05-31 20:13:14] [INFO]   Master table null % = 0.08% OK
+[2026-05-31 20:13:14] [INFO]   Late delivery rate = 8.1% OK
+[2026-05-31 20:13:14] [INFO]   RFM customers = 93,350 OK
+[2026-05-31 20:13:14] [INFO] =======================================================
+[2026-05-31 20:13:14] [INFO] LOAD PHASE — Saving outputs
+[2026-05-31 20:13:14] [INFO] =======================================================
+[2026-05-31 20:13:16] [INFO]   Saved master_flat_table.csv          | 110,189 rows | 39835 KB
+[2026-05-31 20:13:17] [INFO]   Saved orders_clean.csv               | 96,470 rows | 16532 KB
+[2026-05-31 20:13:18] [INFO]   Saved rfm_segments.csv               | 93,350 rows | 6169 KB
+[2026-05-31 20:13:18] [INFO] Generating ETL report...
+[2026-05-31 20:13:18] [INFO] Report saved: etl_report_20260531_201318.txt
+[2026-05-31 20:13:18] [INFO] =======================================================
+[2026-05-31 20:13:18] [INFO] PIPELINE COMPLETE — SUCCESS
+[2026-05-31 20:13:18] [INFO] =======================================================
